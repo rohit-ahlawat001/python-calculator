@@ -12,16 +12,16 @@
     
 # checkDivisionError(10, 2)
 
-def throwError(valOne, valTwo):
-    valThree = None
-    try:
-        valThree = valOne / valTwo
-        print(valThree)
-        return valThree
-    except ZeroDivisionError:
-        raise ZeroDivisionError("Kindly add the valid number")
+# def throwError(valOne, valTwo):
+#     valThree = None
+#     try:
+#         valThree = valOne / valTwo
+#         print(valThree)
+#         return valThree
+#     except ZeroDivisionError:
+#         raise ZeroDivisionError("Kindly add the valid number")
     
-throwError(5, 0)
+# throwError(5, 0)
 
 # Creating program for checking the Value Error
 value_one = input("Enter the first value: ")
