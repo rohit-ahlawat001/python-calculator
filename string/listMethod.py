@@ -12,3 +12,7 @@ print(llist2[-1])  # Output: cherry
 addItem1 = ["apple", "banana", "cherry"]
 addItem1.append("orange")
 print(addItem1)  # Output: ['apple', 'banana', 'cherry', 'orange']
+
+addItem2 = ["apple", "banana", "cherry"]
+addItem2.append(["orange", "kiwi"])
+print(addItem2)  # Output: ['apple', 'banana', 'cherry', ['orange', 'kiwi']]
