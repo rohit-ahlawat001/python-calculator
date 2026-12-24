@@ -7,3 +7,8 @@ print(thislist[0])  # Output: apple
 
 llist2 = ["apple", "banana", "cherry"]
 print(llist2[-1])  # Output: cherry
+
+
+addItem1 = ["apple", "banana", "cherry"]
+addItem1.append("orange")
+print(addItem1)  # Output: ['apple', 'banana', 'cherry', 'orange']
