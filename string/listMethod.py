@@ -34,3 +34,7 @@ list4 = [1, 2, 3, 4, 5]
 list4.insert(2, 10)
 print(list4)  # Output: [1, 2, 10, 3
 
+# REMOVE METHOD OF LISTING
+list5 = [1, 2, 3, 4, 5]
+list5.remove(3)
+print(list5)  # Output: [1, 2, 4, 5]
