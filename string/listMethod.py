@@ -16,3 +16,10 @@ print(addItem1)  # Output: ['apple', 'banana', 'cherry', 'orange']
 addItem2 = ["apple", "banana", "cherry"]
 addItem2.append(["orange", "kiwi"])
 print(addItem2)  # Output: ['apple', 'banana', 'cherry', ['orange', 'kiwi']]
+
+addItem2 = ["apple", "banana", "cherry", ["orange", "kiwi"]]
+
+print(addItem2[3])     # ['orange', 'kiwi']
+print(addItem2[3][0])  # orange
+print(addItem2[3][1])  # kiwi  (In case of nested list, we can access the items by referring to the index number of the nested list followed by the index number of the item inside that nested list.)
+
