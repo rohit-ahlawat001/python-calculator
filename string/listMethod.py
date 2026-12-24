@@ -23,3 +23,7 @@ print(addItem2[3])     # ['orange', 'kiwi']
 print(addItem2[3][0])  # orange
 print(addItem2[3][1])  # kiwi  (In case of nested list, we can access the items by referring to the index number of the nested list followed by the index number of the item inside that nested list.)
 
+list3 = [1, 2, 3, 4, 5]
+list3.extend([6])
+print(list3)  # Output: [1, 2, 3, 4, 5, 6]
+
