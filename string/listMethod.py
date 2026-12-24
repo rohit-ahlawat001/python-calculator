@@ -35,6 +35,9 @@ list4.insert(2, 10)
 print(list4)  # Output: [1, 2, 10, 3
 
 # REMOVE METHOD OF LISTING
-list5 = [1, 2, 3, 4, 5]
+list5 = [1, 20, 3, 4, 5, 10]
 list5.remove(3)
+print(list5)  # Output: [1, 2, 4, 5]
+
+list5.pop(1)
 print(list5)  # Output: [1, 2, 4, 5]
