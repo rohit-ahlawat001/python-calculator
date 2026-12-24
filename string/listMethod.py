@@ -41,3 +41,5 @@ print(list5)  # Output: [1, 2, 4, 5]
 
 list5.pop(1)
 print(list5)  # Output: [1, 2, 4, 5]
+
+# While remmoving the items then can not remove the last item of the list because it will give an error. So, we can use pop() method to remove the last item of the list.
