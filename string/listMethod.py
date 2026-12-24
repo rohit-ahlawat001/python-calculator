@@ -43,3 +43,15 @@ list5.pop(1)
 print(list5)  # Output: [1, 2, 4, 5]
 
 # While remmoving the items then can not remove the last item of the list because it will give an error. So, we can use pop() method to remove the last item of the list.
+
+# Sort List Alphanumerically
+# Sort is case sensitive, with all capital letters being sorted before lower case letters:
+
+thislist = ["orange", "mango", "kiwi", "pineapple", "banana"]
+thislist.sort()
+print(thislist)
+
+#case insensitive sort
+thislist = ["orange", "Mango", "kiwi", "Pineapple", "banana"]
+thislist.sort()
+print(thislist)  # Output: ['Mango', 'Pineapple', 'banana', 'kiwi', 'orange']
