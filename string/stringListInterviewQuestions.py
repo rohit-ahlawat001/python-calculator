@@ -60,10 +60,18 @@ print("File Workings")
 # Clear Drafts
 # Given drafts = ["d1", "d2"], empty the list in place so any other variable pointing to it also sees [] (clear()).
 
+def unique(nums):
+    seen = set()
+    write = 0
 
-def unique():
-    nums = [4, 2, 4, 1, 2, 5]
-    newnumm = nums.set(nums)
-    print(newnumm)
+    for x in nums:
+        if x not in seen:
+            seen.add(x)
+            nums[write] = x
+            write += 1
 
-unique()
+    del nums[write:]  # cut off the leftover tail
+
+nums = [4, 2, 4, 1, 2, 5]
+unique(nums)
+print(nums)  # [4, 2, 1, 5]
