@@ -2,6 +2,63 @@ print("File Workings")
 
 # Given nums = [4, 2, 4, 1, 2, 5], remove duplicates in place while keeping first-seen order (explain why naive for x in nums: nums.remove(x) is a bug).
 
+
+# LIST OF THE QUESTION FO THE REAL BASE USE IN THE PROJECT FOR THE STRING AND THE LIST
+
+# String Methods (Everyday Tasks)
+# Login Email Check
+# Given email = "  User@Example.COM  ", clean spaces and lowercase it so it matches a database record (strip(), lower()).
+
+
+# Filename Extension Check
+# Given filename = "report_final.PDF", check if it ends with ".pdf" after normalizing case (endswith()).
+
+# Name Formatting
+
+# Given full_name = "aarav sharma", convert it to "Aarav Sharma" (title()).
+
+# Price Tag Cleanup
+
+# Given price = "$499.00", remove the leading "$" and split the rupees/dollars part from the paise/cents part (removeprefix(), split(".")).
+
+# Word Masking
+
+# Given message = "My OTP is 482910", replace "482910" with "******" (replace()).
+
+# CSV Tag Builder
+
+# Given tags = ["python", "beginner", "notes"], turn them into one string "python, beginner, notes" (join()).
+
+# List Methods (Everyday Tasks)
+# Shopping Cart Add
+
+# Start with cart = ["milk", "eggs"], add "bread" to the end (append()), then add ["butter", "jam"] from a second list (extend()).
+
+# Pinned Reminder
+
+# Start with tasks = ["check email", "standup"], put "fix login bug" at position 0 (insert()).
+
+# Remove Out-of-Stock Item
+
+# Given items = ["pen", "notebook", "marker", "pen"], remove the first "pen" (remove()).
+
+# Undo Last Action
+
+# Given history = ["open", "type", "bold"], remove and return "bold" (pop()).
+
+# Count Votes
+
+# Given votes = ["yes", "no", "yes", "yes"], count how many "yes" votes there are (count()).
+
+# Alphabetical Contact List
+
+# Given names = ["Zoya", "arjun", "Meera"], sort them in place after normalizing case (sort(key=str.lower)).
+
+# Clear Drafts
+
+# Given drafts = ["d1", "d2"], empty the list in place so any other variable pointing to it also sees [] (clear()).
+
+
 def unique():
     nums = [4, 2, 4, 1, 2, 5]
     newnumm = nums.set(nums)
