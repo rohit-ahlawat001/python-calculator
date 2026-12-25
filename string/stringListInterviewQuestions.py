@@ -13,49 +13,51 @@ print("File Workings")
 # Filename Extension Check
 # Given filename = "report_final.PDF", check if it ends with ".pdf" after normalizing case (endswith()).
 
-# Name Formatting
 
+# Name Formatting
 # Given full_name = "aarav sharma", convert it to "Aarav Sharma" (title()).
 
-# Price Tag Cleanup
 
+# Price Tag Cleanup
 # Given price = "$499.00", remove the leading "$" and split the rupees/dollars part from the paise/cents part (removeprefix(), split(".")).
 
-# Word Masking
 
+# Word Masking
 # Given message = "My OTP is 482910", replace "482910" with "******" (replace()).
 
-# CSV Tag Builder
 
+# CSV Tag Builder
 # Given tags = ["python", "beginner", "notes"], turn them into one string "python, beginner, notes" (join()).
 
-# List Methods (Everyday Tasks)
-# Shopping Cart Add
 
+# List Methods (Everyday Tasks)
+
+
+# Shopping Cart Add
 # Start with cart = ["milk", "eggs"], add "bread" to the end (append()), then add ["butter", "jam"] from a second list (extend()).
 
-# Pinned Reminder
 
+# Pinned Reminder
 # Start with tasks = ["check email", "standup"], put "fix login bug" at position 0 (insert()).
 
-# Remove Out-of-Stock Item
 
+# Remove Out-of-Stock Item
 # Given items = ["pen", "notebook", "marker", "pen"], remove the first "pen" (remove()).
 
-# Undo Last Action
 
+# Undo Last Action
 # Given history = ["open", "type", "bold"], remove and return "bold" (pop()).
 
-# Count Votes
 
+# Count Votes
 # Given votes = ["yes", "no", "yes", "yes"], count how many "yes" votes there are (count()).
 
-# Alphabetical Contact List
 
+# Alphabetical Contact List
 # Given names = ["Zoya", "arjun", "Meera"], sort them in place after normalizing case (sort(key=str.lower)).
 
-# Clear Drafts
 
+# Clear Drafts
 # Given drafts = ["d1", "d2"], empty the list in place so any other variable pointing to it also sees [] (clear()).
 
 
