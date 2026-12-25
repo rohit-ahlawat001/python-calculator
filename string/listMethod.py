@@ -59,4 +59,4 @@ print(thislist)  # Output: ['Mango', 'Pineapple', 'banana', 'kiwi', 'orange']
 # prining case insensitive sort in lower case
 thislist = ["orange", "Mango", "kiwi", "Pineapple", "banana"]
 thislist.sort(key=str.lower)    
-print(thislist)  # Output: ['banana', 'kiwi', 'Mango', 'orange', 'Pineapple']
+print(thislist)  # Output: ['banana', 'kiwi', 'Mango', 'orange', 'Pineapple']   
