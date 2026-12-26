@@ -82,18 +82,18 @@ print("File Workings")
 # Login Email Check
 # Given email = "  User@Example.COM  ", clean spaces and lowercase it so it matches a database record (strip(), lower()).
 
-def cleanEmail(email: str):
-    return email.strip().lower()
+# def cleanEmail(email: str):
+#     return email.strip().lower()
 
-exampleEmail = "rohit.admtechnologies@gmail.com"
-inputEmail = input("Enter the Email: " )
-cleanedEmail = cleanEmail(inputEmail)
-print(cleanedEmail)
+# exampleEmail = "rohit.admtechnologies@gmail.com"
+# inputEmail = input("Enter the Email: " )
+# cleanedEmail = cleanEmail(inputEmail)
+# print(cleanedEmail)
 
-if cleanedEmail == exampleEmail:
-    print("Email Matched")
-else:
-    print("Email Not Matched")
+# if cleanedEmail == exampleEmail:
+#     print("Email Matched")
+# else:
+#     print("Email Not Matched")
 
 
 
@@ -103,3 +103,10 @@ else:
 # Word Masking
 # Given message = "My OTP is 482910", replace "482910" with "******" (replace()).
 
+def wordMasking(number: int):
+    return maskingNumber.replace()
+
+number = int(input("Enter the number: "))
+print(number)
+maskedNumber = wordMasking(number)
+print(f"Your OTP number is", {maskedNumber})
