@@ -106,3 +106,7 @@ print("File Workings")
 otp = input("Enter your otp: ")
 maskedinput = otp.replace(otp, "*" * len(otp))
 print(f"YOur otp is", {maskedinput})
+
+otp = input("Enter your otp: ")
+maskedinput = "*" * len(otp)
+print(f"YOur otp is", {maskedinput})
