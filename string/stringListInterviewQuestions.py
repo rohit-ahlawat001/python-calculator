@@ -75,3 +75,22 @@ print("File Workings")
 # nums = [4, 2, 4, 1, 2, 5]
 # unique(nums)
 # print(nums)  # [4, 2, 1, 5]
+
+
+#### STRING QUESTIONS
+
+# Login Email Check
+# Given email = "  User@Example.COM  ", clean spaces and lowercase it so it matches a database record (strip(), lower()).
+
+def cleanEmail(email: str):
+    return email.strip().lower()
+
+exampleEmail = "rohit.admtechnologies@gmail.com"
+inputEmail = input("Enter the Email: " )
+cleanedEmail = cleanEmail(inputEmail)
+print(cleanedEmail)
+
+if cleanedEmail == exampleEmail:
+    print("Email Matched")
+else:
+    print("Email Not Matched")
