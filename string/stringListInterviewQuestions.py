@@ -103,10 +103,6 @@ print("File Workings")
 # Word Masking
 # Given message = "My OTP is 482910", replace "482910" with "******" (replace()).
 
-def wordMasking(number: int):
-    return maskingNumber.replace()
-
-number = int(input("Enter the number: "))
-print(number)
-maskedNumber = wordMasking(number)
-print(f"Your OTP number is", {maskedNumber})
+otp = input("Enter your otp: ")
+maskedinput = otp.replace(otp, "*" * len(otp))
+print(f"YOur otp is", {maskedinput})
