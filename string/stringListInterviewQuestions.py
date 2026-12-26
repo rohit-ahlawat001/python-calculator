@@ -94,3 +94,8 @@ if cleanedEmail == exampleEmail:
     print("Email Matched")
 else:
     print("Email Not Matched")
+
+
+
+# Filename Extension Check
+# Given filename = "report_final.PDF", check if it ends with ".pdf" after normalizing case (endswith()).
