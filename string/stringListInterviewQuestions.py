@@ -110,3 +110,8 @@ print(f"YOur otp is", {maskedinput})
 otp = input("Enter your otp: ")
 maskedinput = "*" * len(otp)
 print(f"YOur otp is", {maskedinput})
+
+
+#### LIST METHODS QUESTIONS ANWERS 
+
+# Start with cart = ["milk", "eggs"], add "bread" to the end (append()), then add ["butter", "jam"] from a second list (extend()).
