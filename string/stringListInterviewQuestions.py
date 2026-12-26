@@ -99,3 +99,7 @@ else:
 
 # Filename Extension Check
 # Given filename = "report_final.PDF", check if it ends with ".pdf" after normalizing case (endswith()).
+
+# Word Masking
+# Given message = "My OTP is 482910", replace "482910" with "******" (replace()).
+
