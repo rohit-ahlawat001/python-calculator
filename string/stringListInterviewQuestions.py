@@ -189,3 +189,5 @@ newList.append("Mango")
 tpple = tuple(newList)
 print(type(tpple))
 print(tpple)
+
+# It's called type conversion (or type casting): you convert the tuple to a list, modify it, and convert it back. It's the standard workaround for tuples being immutable. It creates a new tuple rather than changing the original one.
