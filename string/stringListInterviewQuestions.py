@@ -138,3 +138,11 @@ print("File Workings")
 # cart.append([6,7])
 # print(cart[5][1])
 # # print(cart)
+
+
+### Insert me data Index pe add hota hai or data extend hota hai same index pr or index ki value increase o jati h
+
+# numList=[1,3,4,2,4]
+# numList.insert(4,5)
+# numList.insert(4,6)
+# print(numList)
