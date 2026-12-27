@@ -103,15 +103,20 @@ print("File Workings")
 # Word Masking
 # Given message = "My OTP is 482910", replace "482910" with "******" (replace()).
 
-otp = input("Enter your otp: ")
-maskedinput = otp.replace(otp, "*" * len(otp))
-print(f"YOur otp is", {maskedinput})
+# otp = input("Enter your otp: ")
+# maskedinput = otp.replace(otp, "*" * len(otp))
+# print(f"YOur otp is", {maskedinput})
 
-otp = input("Enter your otp: ")
-maskedinput = "*" * len(otp)
-print(f"YOur otp is", {maskedinput})
+# otp = input("Enter your otp: ")
+# maskedinput = "*" * len(otp)
+# print(f"YOur otp is", {maskedinput})
 
 
 #### LIST METHODS QUESTIONS ANWERS 
 
 # Start with cart = ["milk", "eggs"], add "bread" to the end (append()), then add ["butter", "jam"] from a second list (extend()).
+
+cart = ["milk", "eggs"]
+print(cart)
+cart.append("bread")
+print(cart)
