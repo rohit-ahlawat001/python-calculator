@@ -168,3 +168,24 @@ print("File Workings")
 # items = ["pen", "notebook", "marker", "pen"]
 # items.remove("pen")
 # print(items)
+
+# Count Votes
+# Given votes = ["yes", "no", "yes", "yes"], count how many "yes" votes there are (count()).
+
+# votes = ["yes", "no", "yes", "yes"]
+# yesVotes = votes.count("yes")
+# print(yesVotes)
+
+### TUPLE IS THE IMUTABLE AND THE UNCHANGABLE BUT IF WE NEED TO UPDATE THE VALUE IN THE TUPLE THEN WE NEEDTO CHANGE THE TUPLE INTO THE LIST AND THE MAKE IT TUPLE AGAIN 
+
+### THAT'S WHY WE UPDATE THE VALUE INTO THE TUPLE
+
+tpple = ("apple", "banana", "cherry")
+print(tpple)
+print(type(tpple))
+newList =list(tpple)
+print(type(newList))
+newList.append("Mango")
+tpple = tuple(newList)
+print(type(tpple))
+print(tpple)
