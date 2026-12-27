@@ -116,7 +116,25 @@ print("File Workings")
 
 # Start with cart = ["milk", "eggs"], add "bread" to the end (append()), then add ["butter", "jam"] from a second list (extend()).
 
-cart = ["milk", "eggs"]
-print(cart)
-cart.append("bread")
-print(cart)
+# cart = ["milk", "eggs"]
+# print(cart)
+# cart.append("bread")
+# print(cart)
+
+### Extend List Using the Extend Method use the data adding inside the list 
+
+# cart =["milk", "eggs", "bread"]
+# cart.extend(["Butter", "Jam"])
+# print(cart)
+
+
+### Append using the append method inside the nexted listing
+
+# cart = ["milk", "eggs", "bread"]
+# cart.append(["butter", "jam"])
+# print(cart)
+
+# cart = [1,2,3,4,5]
+# cart.append([6,7])
+# print(cart[5][1])
+# # print(cart)
