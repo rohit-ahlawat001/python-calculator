@@ -146,3 +146,10 @@ print("File Workings")
 # numList.insert(4,5)
 # numList.insert(4,6)
 # print(numList)
+
+# Pinned Reminder
+# Start with tasks = ["check email", "standup"], put "fix login bug" at position 0 (insert()).
+
+# tasks = ["check email", "standup"]
+# tasks.insert(0, "fix login bug")
+# print(tasks)
