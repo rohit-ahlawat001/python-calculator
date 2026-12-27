@@ -158,13 +158,13 @@ print("File Workings")
 # Remove Out-of-Stock Item
 # Given items = ["pen", "notebook", "marker", "pen"], remove the first "pen" (remove()).
 
-items = ["pen", "notebook", "marker", "pen"]
-out_of_stock = "pen"
+# items = ["pen", "notebook", "marker", "pen"]
+# out_of_stock = "pen"
 
-if out_of_stock in items:
-    items.remove(out_of_stock)
-print(items)
+# if out_of_stock in items:
+#     items.remove(out_of_stock)
+# print(items)
 
-items = ["pen", "notebook", "marker", "pen"]
-items.remove("pen")
-print(items)
+# items = ["pen", "notebook", "marker", "pen"]
+# items.remove("pen")
+# print(items)
