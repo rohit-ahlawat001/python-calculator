@@ -68,27 +68,39 @@ print(thislist)  # Output: ['banana'    , 'kiwi', 'Mango', 'orange', 'Pineapple'
 # Python by default case-sensitive hai — isliye "Python" aur "python" alag-alag maane jaate hain ("Python" == "python" ka result False aata hai). Jab aap case-insensitive comparison ya search karte hain, toh "Python", "python", aur "PYTHON" sabko same treat kiya jaata hai.
 
 
-Popular Case-Sensitive Languages
-C / C++
+# Popular Case-Sensitive Languages
+# C / C++
 
-Java
+# Java
 
-Python
+# Python
 
-JavaScript / TypeScript
+# JavaScript / TypeScript
 
-C#
+# C#
 
-Go (Golang)
+# Go (Golang)
 
-Rust
+# Rust
 
-PHP (variables aur constants case-sensitive hote hain; function/class names mostly case-insensitive)
+# PHP (variables aur constants case-sensitive hote hain; function/class names mostly case-insensitive)
 
-Swift
+# Swift
 
-Kotlin
+# Kotlin
 
-Ruby
+# Ruby
 
-Perl
+# Perl
+
+
+# Quick Contrast: Case-Insensitive Languages (Comparison ke liye)
+# SQL (keywords/table names usually case-insensitive; DB/OS ke hisaab se kabhi-kabhi vary kar sakta hai)
+
+# HTML / CSS (tags aur property names)
+
+# VB / VB.NET
+
+# Pascal / Delphi
+
+# Fortran
