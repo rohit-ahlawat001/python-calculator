@@ -61,3 +61,8 @@ print(thislist)  # Output: ['Mango', 'Pineapple', 'banana', 'kiwi', 'orange']
 thislist = ["orange", "Mango", "kiwi", "Pineapple", "banana"]
 thislist.sort(key=str.lower)    
 print(thislist)  # Output: ['banana', 'kiwi', 'Mango', 'orange', 'Pineapple']   
+
+
+#### CASE SENSITIVE 
+
+# Python by default case-sensitive hai — isliye "Python" aur "python" alag-alag maane jaate hain ("Python" == "python" ka result False aata hai). Jab aap case-insensitive comparison ya search karte hain, toh "Python", "python", aur "PYTHON" sabko same treat kiya jaata hai.
