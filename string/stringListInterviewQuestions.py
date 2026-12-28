@@ -180,15 +180,15 @@ print("File Workings")
 
 ### THAT'S WHY WE UPDATE THE VALUE INTO THE TUPLE
 
-tpple = ("apple", "banana", "cherry")
-print(tpple)
-print(type(tpple))
-newList =list(tpple)
-print(type(newList))
-newList.append("Mango")
-tpple = tuple(newList)
-print(type(tpple))
-print(tpple)
+# tpple = ("apple", "banana", "cherry")
+# print(tpple)
+# print(type(tpple))
+# newList =list(tpple)
+# print(type(newList))
+# newList.append("Mango")
+# tpple = tuple(newList)
+# print(type(tpple))
+# print(tpple)
 
 # It's called type conversion (or type casting): you convert the tuple to a list, modify it, and convert it back. It's the standard workaround for tuples being immutable. It creates a new tuple rather than changing the original one.
 
