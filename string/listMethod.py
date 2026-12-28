@@ -34,6 +34,24 @@ list4 = [1, 2, 3, 4, 5]
 list4.insert(2, 10)
 print(list4)  # Output: [1, 2, 10, 3]
 
+
+
+# Donon ka kaam alag hai, isliye unke arguments ka type bhi alag hota hai:
+
+# append(x) ek single element leta hai aur use list ke end mein 1 item ki tarah jodta hai (chahe x number ho, string ho, ya doosri list).
+
+# extend(iterable) ek iterable (jaise list, tuple, set) leta hai aur uske har element ko unpack karke list ke end mein add karta hai.
+
+# Aapke Code Ka Output
+# Python
+# lsOne = [1, 2, 3, 4]
+# lsOne.extend([1])  # [1] khula -> 1 add hua  => [1, 2, 3, 4, 1]
+# lsOne.append(2)    # 2 directly add hua     => [1, 2, 3, 4, 1, 2]
+# print(lsOne)       # [1, 2, 3, 4, 1, 2]
+
+
+
+
 # REMOVE METHOD OF LISTING
 list5 = [1, 20, 3, 4, 5, 10]
 list5.remove(3)
