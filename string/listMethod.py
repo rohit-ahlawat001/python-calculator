@@ -37,10 +37,11 @@ print(list4)  # Output: [1, 2, 10, 3
 # REMOVE METHOD OF LISTING
 list5 = [1, 20, 3, 4, 5, 10]
 list5.remove(3)
-print(list5)  # Output: [1, 2, 4, 5]
+print(list5)  # Output: [1, 20, 4, 5, 10]
 
 list5.pop(1)
-print(list5)  # Output: [1, 2, 4, 5]
+print(list5)  # Output: [1, 4, 5, 10]
+
 
 # While remmoving the items then can not remove the last item of the list because it will give an error. So, we can use pop() method to remove the last item of the list.
 
