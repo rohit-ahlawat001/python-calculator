@@ -7,6 +7,36 @@
 
 # * Note: Set items are unchangeable, but you can remove items and add new items.
 
+
+# 1. Unordered (Koi fixed order nahi)
+# Set mein items kisi position/sequence mein store nahi hote. Elements unke hash values ke hisaab se buckets mein jaate hain.
+
+# Isliye print() karne par order har baar ya naye elements add/remove karne ke baad badal sakta hai.
+
+# Equality check mein order matter nahi karta:
+
+# Python
+# {1, 2, 3} == {3, 1, 2}  # True
+# 2. Unchangeable* (Existing items ko in-place edit nahi kar sakte)
+# Aap set ke andar baithe kisi specific element ko replace/modify nahi kar sakte (jaise list mein lst[0] = 99).
+
+# * (star) ka matlab: Set khud mutable hai—aap naye items add (.add(), .update()) aur purane items remove (.remove(), .discard(), .pop()) kar sakte hain.
+
+# Agar aapko set ko bilkul freeze/immutable karna hai, toh frozenset use hota hai.
+
+# 3. Unindexed (Index se access ya slice nahi kar sakte)
+# Set mein 0, 1, 2 jaise indices exist nahi karte.
+
+# Direct indexing aur slicing error deti hai:
+
+# Python
+# s = {"apple", "banana", "mango"}
+# # s[0]     -> TypeError: 'set' object is not subscriptable
+# # s[0:2]   -> TypeError: 'set' object is not subscriptable
+
+
+
+
 # Sets are written with curly brackets.
 
 # ExampleGet your own Python Server
