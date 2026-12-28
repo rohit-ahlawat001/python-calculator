@@ -32,7 +32,7 @@ print(list3)  # Output: [1, 2, 3, 4, 5, 6]
 # INSERT METHOD OF LISTING
 list4 = [1, 2, 3, 4, 5]
 list4.insert(2, 10)
-print(list4)  # Output: [1, 2, 10, 3
+print(list4)  # Output: [1, 2, 10, 3]
 
 # REMOVE METHOD OF LISTING
 list5 = [1, 20, 3, 4, 5, 10]
@@ -60,7 +60,7 @@ print(thislist)  # Output: ['Mango', 'Pineapple', 'banana', 'kiwi', 'orange']
 # prining case insensitive sort in lower case
 thislist = ["orange", "Mango", "kiwi", "Pineapple", "banana"]
 thislist.sort(key=str.lower)    
-print(thislist)  # Output: ['banana', 'kiwi', 'Mango', 'orange', 'Pineapple']   
+print(thislist)  # Output: ['banana'    , 'kiwi', 'Mango', 'orange', 'Pineapple']   
 
 
 #### CASE SENSITIVE 
