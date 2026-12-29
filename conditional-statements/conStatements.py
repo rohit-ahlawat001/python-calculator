@@ -26,10 +26,15 @@
 # 2. Age below 18 → Not eligible to vote.
 # 3. Age cannot be negative → Invalid age.
 
-ageVal = int(input("Enter Age: "))
-if ageVal >= 18:
-    print("Eligible to vote")
-elif ageVal < 18 and ageVal >=0:
-    print("Not eligible to vote")
-else :
-    print("invalid Age")
+# ageVal = int(input("Enter Age: "))
+# if ageVal >= 18:
+#     print("Eligible to vote")
+# elif ageVal < 18 and ageVal >=0:
+#     print("Not eligible to vote")
+# else :
+#     print("invalid Age")
+
+
+# Find the middle number among three distinct numbers.
+
+# Write a program that accepts three numbers and prints the middle value (neither the largest nor the smallest).
