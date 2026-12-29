@@ -25,3 +25,11 @@
 # 1. Age 18 or above → Eligible to vote.
 # 2. Age below 18 → Not eligible to vote.
 # 3. Age cannot be negative → Invalid age.
+
+ageVal = int(input("Enter Age: "))
+if ageVal >= 18:
+    print("Eligible to vote")
+elif ageVal < 18 and ageVal >=0:
+    print("Not eligible to vote")
+else :
+    print("invalid Age")
