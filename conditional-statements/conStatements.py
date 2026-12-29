@@ -17,3 +17,11 @@
 #     print(f"{num} is a negative number")
 # else:
 #     print(f"{num} is  Zero")
+
+
+###### Write a Python program to check whether a person is eligible to vote.
+
+# CONDITIONS
+# 1. Age 18 or above → Eligible to vote.
+# 2. Age below 18 → Not eligible to vote.
+# 3. Age cannot be negative → Invalid age.
